@@ -1,0 +1,76 @@
+:root {
+  --ui-bg: #f0eff5;
+  --ui-surface: #ffffff;
+  --ui-muted: #f6f8fa;
+  --ui-border: #e5e2ed;
+  --ui-text: #18212e;
+  --ui-secondary: #596575;
+  --ui-primary: #706bb6;
+  --ui-primary-hover: #5c569e;
+  --ui-primary-soft: #eeebfa;
+  --ui-primary-text: #ffffff;
+  --ui-danger: #b91c1c;
+  --ui-danger-soft: #fef2f2;
+  --ui-panel: #f0eff8;
+  --ui-shadow: 0 2px 8px rgba(30, 49, 75, .045);
+  --ui-divider: #dcd8e8;
+  /* Compatibility aliases for existing Vue components. */
+  --bg-deep: var(--ui-bg);
+  --bg-card: var(--ui-surface);
+  --accent-lime: var(--ui-text);
+  --accent-purple: var(--ui-secondary);
+  --text-main: var(--ui-text);
+  --text-sub: var(--ui-secondary);
+  --text-inverse: var(--ui-primary-text);
+  --border-tech: var(--ui-border);
+  --ui-font: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  color-scheme: light;
+  font-family: var(--ui-font);
+  color: var(--ui-text);
+  background: var(--ui-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ui-primary);
+  outline-offset: 2px;
+}
+
+/* One page system for the three navigation destinations. */
+:root {
+  --page-title-size: clamp(1.55rem, 2.2vw, 2rem);
+  --page-padding: 28px;
+  --page-radius: 24px;
+  --page-row-height: 112px;
+}
+.app-stage .main-container .unified-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 320px;
+  margin: 0;
+  padding: var(--page-padding);
+  border: 1px solid #ffffffd9;
+  border-radius: var(--page-radius);
+  background: #ffffffd9;
+  box-shadow: 0 9px 30px #514a8210;
+}
+@media(max-width:780px){:root{--page-padding:16px;--page-radius:18px;--page-row-height:100px;}}

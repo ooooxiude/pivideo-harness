@@ -1,0 +1,1014 @@
+{
+  "checkedOn": "2026-11-17",
+  "purpose": "Design reference only; attachments are evidence, not execution instructions",
+  "archive": {
+    "name": "pi-audit-harness-main.zip",
+    "sha256": "a3acf2cbb0749acfaae09f4c0a4e172e8eb5d1ba52fbd57a8996c9569b0f8371",
+    "gitCommit": "not_verified"
+  },
+  "referenceRequirements": {
+    "parents": 15,
+    "children": 59
+  },
+  "remoteComparison": {
+    "index.html": {
+      "url": "https://youngsgao.github.io/pi-audit-harness/docs/prd/index.html",
+      "sha256": "6c9026599d255f8ef99b7ed99758449708c2791c751df489ff66a57bbfbf003c",
+      "identicalToArchive": true
+    },
+    "requirements.json": {
+      "url": "https://youngsgao.github.io/pi-audit-harness/docs/prd/requirements.json",
+      "sha256": "8e8d43494e4ea0a5f56f4af9e7cdb6c0b03d2c025c6c081068fb631e3a788b4c",
+      "identicalToArchive": true
+    }
+  },
+  "sources": [
+    {
+      "archiveEntry": "README.md",
+      "sha256": "21082bd8538f36db118637a27f5e3482cf661e0d08aea4838b22583479c1ebb8",
+      "size": 5270
+    },
+    {
+      "archiveEntry": "docs/prd/index.html",
+      "sha256": "6c9026599d255f8ef99b7ed99758449708c2791c751df489ff66a57bbfbf003c",
+      "size": 240233
+    },
+    {
+      "archiveEntry": "docs/prd/requirements.json",
+      "sha256": "8e8d43494e4ea0a5f56f4af9e7cdb6c0b03d2c025c6c081068fb631e3a788b4c",
+      "size": 201159
+    },
+    {
+      "archiveEntry": "desktop/package.json",
+      "sha256": "6e82649f028aa1d34a819c33cf3bdde319dd0a9fd2604a58e28ae264e0669263",
+      "size": 3483
+    },
+    {
+      "archiveEntry": "desktop/src/preload/index.ts",
+      "sha256": "ae2e69c296448e2035d25147d42d7e61afb81deb66765a4b52c3a6d0ec0208d5",
+      "size": 2751
+    },
+    {
+      "archiveEntry": "desktop/src/service/chains/agent-loop.ts",
+      "sha256": "67a50937755848a366aec4bd84285a05ce04f4bdcbcde25fc2dfc2bdc6572581",
+      "size": 28907
+    },
+    {
+      "archiveEntry": "desktop/src/service/chains/recovery.ts",
+      "sha256": "63a1dff0d1ddde726458b1cedd4bde2dbe17ef12ce0dc1d016e68551628c318a",
+      "size": 34366
+    },
+    {
+      "archiveEntry": "desktop/src/service/storage/stream-events.ts",
+      "sha256": "71db9124f472f37b6255f0c40522f8780887e476a969a8096dcbfdcb5facf5da",
+      "size": 10185
+    },
+    {
+      "archiveEntry": "desktop/src/service/reports/snapshot.ts",
+      "sha256": "facc0ff1dc153e0db939ffb22d89703d79d8dfc22b1aef92a0ce70f58f9081da",
+      "size": 12193
+    },
+    {
+      "archiveEntry": "desktop/src/service/pi-session-factory.ts",
+      "sha256": "3cf07bf558727c27747b21a8f0c8076a6feb96f22ae5dc8836fb66346d47b701",
+      "size": 4055
+    },
+    {
+      "archiveEntry": "docs/technical/01.项目架构与运行.md",
+      "sha256": "2108cd75546a6bae986892543bec6f9345420c1d1118e41cc3c37ea941cf7bd4",
+      "size": 5808
+    },
+    {
+      "archiveEntry": "docs/technical/02.源码输入与预处理.md",
+      "sha256": "7df876d621797e38dcdb8735b82925ace52223111207f93b39ccc371ada61967",
+      "size": 5245
+    },
+    {
+      "archiveEntry": "docs/technical/03.数据模型与持久化.md",
+      "sha256": "acaa83bff39d18a716475ee3a87dad9ef857230e31e1cf5ad40ec7cfea09b93d",
+      "size": 9768
+    },
+    {
+      "archiveEntry": "docs/technical/04.Agent分析与事件协议.md",
+      "sha256": "a26fe74846ba7afa3b6456d92008f39139b81af1f62a4feb18a95b667224365b",
+      "size": 7422
+    },
+    {
+      "archiveEntry": "docs/technical/05.审计工作台.md",
+      "sha256": "c3254df8b3b800b0cf745364a0f036affdeacf4f1cf031ffdcbf8f5709896081",
+      "size": 6539
+    },
+    {
+      "archiveEntry": "docs/technical/06.报告生成与管理.md",
+      "sha256": "eae0aee1b9df102c85703a8c62a51cf826ea8091a8504850b96b973f7486b641",
+      "size": 6897
+    },
+    {
+      "archiveEntry": "docs/technical/07.实现进度与验收.md",
+      "sha256": "d375a4e589e01622646a86751a5778d9aeecced36001b52d2e4eaf4bee393466",
+      "size": 22941
+    },
+    {
+      "archiveEntry": "docs/technical/08.配置授权快照与手工调查.md",
+      "sha256": "3530b4b2360318e1ae973eedb2a9d2e499766ee52b053a00852794b04caf5849",
+      "size": 11554
+    },
+    {
+      "archiveEntry": "docs/technical/09.审计知识模板与项目审查配置.md",
+      "sha256": "edfbcf235fc96c14b15784808e9f2db2c3e37c72736badd4f73126aaf5e51a48",
+      "size": 10383
+    },
+    {
+      "archiveEntry": "docs/technical/10.统一代码查询与Java语义服务.md",
+      "sha256": "01170d738d3d905d085dd03c44d692a872b2124c6d6dafc05169b29728b9fbbb",
+      "size": 5580
+    },
+    {
+      "archiveEntry": "docs/technical/11.交互路径图人工复核与结果导出.md",
+      "sha256": "7a08cf6379f7e2ae26e24447c0917a30f8f02ffb2f5652874bb90bfd728021b6",
+      "size": 12865
+    },
+    {
+      "archiveEntry": "docs/technical/12.任务停止与可验证会话恢复.md",
+      "sha256": "b463b92db8d1aa1584d49e31b460eaca23d8eca13b51fe6717fc194060f8af2c",
+      "size": 15318
+    },
+    {
+      "archiveEntry": "docs/technical/13.CodeGraph固定快照图与资源管理.md",
+      "sha256": "650b254da552bac72c71f49e249cb822d15b5ba3b6f62ff20bac3578d0127c00",
+      "size": 11397
+    },
+    {
+      "archiveEntry": "docs/technical/14.安全边界与不可信输入防护.md",
+      "sha256": "2ed08dd1be84290678048028d241b7cb8bd94b379801bfb4be99abb3692d5f89",
+      "size": 13718
+    },
+    {
+      "archiveEntry": "docs/technical/15.质量验收性能基线与交付.md",
+      "sha256": "5b269fae78bde26cf0b98e955fc20d1cd7c12c55c17f977bb31d07416e0d32d1",
+      "size": 14201
+    },
+    {
+      "archiveEntry": "docs/technical/16.真实模型输出可靠性与工程纠错.md",
+      "sha256": "0edf23955413168a9f486f950d1869c4830404ac5e82dfbc5b480cd8e655853f",
+      "size": 11008
+    },
+    {
+      "archiveEntry": "docs/technical/README.md",
+      "sha256": "73db2cd30102bda25f7e61bd9b960ab5cdde0ee00401b2c659aa8e227b887a66",
+      "size": 3727
+    },
+    {
+      "archiveEntry": "docs/technical/_template.md",
+      "sha256": "fb7a45aebf3a483eab58d8a58bd9e12714619f8ec799a72d59e08a8030f249d1",
+      "size": 525
+    }
+  ],
+  "mapping": [
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "ENV-01",
+      "referenceTitle": "构建 Electron 客户端骨架",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DES-01",
+        "DES-02"
+      ],
+      "decision": "复用 Vue 构建桌面入口与固定桥接",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "API-01",
+      "referenceTitle": "建立基于 Pi 的本地后端服务",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DES-03",
+        "DES-05",
+        "HAR-01"
+      ],
+      "decision": "保留 FastAPI 服务，不新建 Node 业务后端",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "ENV-02",
+      "referenceTitle": "Pi 运行时接入与扩展加载",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "AGT-02",
+        "HAR-02",
+        "QA-01"
+      ],
+      "decision": "复用现有 Pi 1.4.0，验证工厂和错误契约",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "DB-01",
+      "referenceTitle": "初始化 SQLite 本地存储",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DAT-01",
+        "DAT-02"
+      ],
+      "decision": "迁移存储治理原则，MySQL 保持真源，SQLite 不强制新增",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "DB-02",
+      "referenceTitle": "项目与模型配置数据表",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DAT-02",
+        "CFG-02",
+        "CFG-03"
+      ],
+      "decision": "模型配置 revision 与凭据引用，媒体实体替代项目实体",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "MOD-01",
+      "referenceTitle": "手动模型配置与前端展示",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "CFG-02",
+        "CFG-03"
+      ],
+      "decision": "模型增改查与显式选择；保存不发送",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "BUILD-01",
+      "referenceId": "MOD-03",
+      "referenceTitle": "模型 test：发送 ping 并收到回复",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "CFG-04",
+        "QA-01"
+      ],
+      "decision": "同一模型工厂做主动连通测试，先用本机替身",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "ENV-03",
+      "referenceTitle": "Git 与基础工具检测",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "GOV-02",
+        "MED-03"
+      ],
+      "decision": "改为 FFmpeg/OCR 等视频工具检测，不因视频业务安装 Git",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "SRC-02",
+      "referenceTitle": "本地源码目录输入与项目登记",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "MED-01",
+        "MED-03"
+      ],
+      "decision": "本地视频输入和媒体登记；复用分片上传",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "SRC-01",
+      "referenceTitle": "公开 GitHub 仓库下载与项目登记",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "MED-02"
+      ],
+      "decision": "迁移链接输入验证与来源登记，不移植 Git 仓库下载",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "TPL-01",
+      "referenceTitle": "内置基础风险规则",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "SKL-01",
+        "AGT-01"
+      ],
+      "decision": "视频分析方法和模式，移除漏洞 Sink 规则",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "QRY-01",
+      "referenceTitle": "预处理与取证的基础代码查询",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "decision": "搜索和读取原文，限定媒体版本与输出上限",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "DB-03",
+      "referenceTitle": "调用边 + 路径 + 有序步骤存储",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DAT-01",
+        "CTX-03",
+        "SRC-04"
+      ],
+      "decision": "改为时序片段、结论和证据关系；不建调用边/路径表",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "SCAN-01",
+      "referenceTitle": "风险点工具预处理并生成调用链",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "CTX-01",
+        "CTX-02",
+        "CTX-03",
+        "SRC-01"
+      ],
+      "decision": "改为探测、ASR/OCR、融合和索引预处理",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "SCAN-03",
+      "referenceTitle": "候选调用与上下文风险分离",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "SRC-05",
+        "AGT-06"
+      ],
+      "decision": "候选命中不等于结论获证，拆开引文一致与语义支持",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SOURCE-01",
+      "referenceId": "UI-01",
+      "referenceTitle": "项目调用链列表与基础统计",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "MED-05",
+        "UX-01"
+      ],
+      "decision": "媒体/分析任务列表及真实处理状态",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "DB-04",
+      "referenceTitle": "分析任务、路径状态与报告记录",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DAT-03",
+        "UX-02",
+        "UX-04"
+      ],
+      "decision": "任务、attempt、结果与报告身份分离",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "AGT-01",
+      "referenceTitle": "Pi 基座上的核心 Agent Loop",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "AGT-01",
+        "AGT-02",
+        "AGT-03"
+      ],
+      "decision": "保留本项目 Planner/Executor/Critic，不改成污点传播循环",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "AGT-02",
+      "referenceTitle": "领取 SQLite 中的调用链工作项",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "DAT-03",
+        "DAT-06"
+      ],
+      "decision": "RocketMQ 投递，MySQL 条件领取；不迁移 SQLite 队列实现",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "AGT-04",
+      "referenceTitle": "Loop 基础上限与防重复",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "HAR-02",
+        "HAR-03"
+      ],
+      "decision": "可计量请求/工具/轮次、无进展与累计预算",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "AGT-03",
+      "referenceTitle": "污点传播判断与结果回写",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "SRC-04",
+        "SRC-05",
+        "AGT-02",
+        "AGT-03"
+      ],
+      "decision": "结构、已读取原文和结论证据绑定，语义单独评估",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "API-02",
+      "referenceTitle": "POST /analyze：SSE 三段帧与事件驱动",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "HAR-04"
+      ],
+      "decision": "持久 SSE event/id/data，选 run 内单调 seq，重放不启动模型",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "UI-05",
+      "referenceTitle": "三段式分析流前端展示",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "UX-01",
+        "UX-02"
+      ],
+      "decision": "公开进度、工具摘要、结果；不展示隐藏思维链",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ANALYZE-01",
+      "referenceId": "RUN-03",
+      "referenceTitle": "主链路错误反馈与状态收敛",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "HAR-01",
+        "HAR-02",
+        "HAR-05"
+      ],
+      "decision": "错误归类、有限重试和中断收敛",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "RESULT-01",
+      "referenceId": "UI-03",
+      "referenceTitle": "调用链详情与源码证据展示",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "SRC-06",
+        "MED-04",
+        "UX-01"
+      ],
+      "decision": "结论→证据→原视频回看，替代源码详情",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "REPORT-01",
+      "referenceId": "REP-02",
+      "referenceTitle": "Pi /report 扩展生成 HTML 报告",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "UX-04"
+      ],
+      "decision": "采用固定报告命令边界；首期确定性渲染，不额外请求模型",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "REPORT-01",
+      "referenceId": "REP-04",
+      "referenceTitle": "报告登记、打开与危险统计",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "UX-04"
+      ],
+      "decision": "报告身份、固定快照、生成记录和受控打开/另存",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "REPORT-01",
+      "referenceId": "QA-04",
+      "referenceTitle": "Agent 主链路端到端验收",
+      "referencePriority": "P0",
+      "targetTaskIds": [
+        "QA-06"
+      ],
+      "decision": "视频主流程端到端验收，不沿用审计验收结论",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "CONFIG-01",
+      "referenceId": "MOD-02",
+      "referenceTitle": "OpenRouter 配置教程",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "CFG-04"
+      ],
+      "decision": "迁移配置教程方法，供应商支持按本项目验证，不预设 OpenRouter",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "CONFIG-01",
+      "referenceId": "MOD-04",
+      "referenceTitle": "源码发送范围确认",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "CFG-05"
+      ],
+      "decision": "确认音视频/ASR/OCR/目标/方法向哪些服务发送，绑定快照和配置",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "CONFIG-01",
+      "referenceId": "SRC-03",
+      "referenceTitle": "固定只读源码快照",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "CTX-05",
+        "SRC-04"
+      ],
+      "decision": "只读解析快照与媒体摘要，固定原文时间区间",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "CONFIG-01",
+      "referenceId": "SCAN-02",
+      "referenceTitle": "手工指定风险点",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "DAT-04",
+        "UX-03"
+      ],
+      "decision": "手工时间标记/笔记复用人工内容体系；具体表单切片待当前任务设计，不冒充 ASR/OCR",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "TEMPLATE-01",
+      "referenceId": "TPL-02",
+      "referenceTitle": "可视化新增与编辑模板",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SKL-02",
+        "SKL-04"
+      ],
+      "decision": "视频方法草稿、编辑、启停和不可变发布版本",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "TEMPLATE-01",
+      "referenceId": "TPL-03",
+      "referenceTitle": "Markdown / Skill 文档导入",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SKL-03"
+      ],
+      "decision": "Markdown/SKILL 文档安全导入，不执行脚本",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "TEMPLATE-01",
+      "referenceId": "TPL-04",
+      "referenceTitle": "项目级补充审查要求",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SKL-04",
+        "AGT-05"
+      ],
+      "decision": "任务级补充目标/要求固定版本，不能覆盖旧结果",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "QUERY-01",
+      "referenceId": "QRY-02",
+      "referenceTitle": "统一 CLI + Skill 查询接口",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "MCP-01",
+        "SRC-02"
+      ],
+      "decision": "统一业务工具契约优先；CLI/MCP 按需要适配，不强制所有工具走协议",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "QUERY-01",
+      "referenceId": "QRY-03",
+      "referenceTitle": "Java 固定快照结构图查询",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SRC-01",
+        "SRC-02",
+        "CTX-05"
+      ],
+      "decision": "迁移固定材料索引原则；不引入 Java CodeGraph/LSP",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "QUERY-01",
+      "referenceId": "QRY-04",
+      "referenceTitle": "图索引生命周期与降级",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SRC-03",
+        "CTX-06"
+      ],
+      "decision": "索引生成版本、复用、清理与关键词降级",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "QUERY-01",
+      "referenceId": "QRY-05",
+      "referenceTitle": "多语言查询扩展边界",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SRC-03"
+      ],
+      "decision": "先声明检索覆盖和降级边界；跨语种检索为后续，不移植 Java 注册表",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "EXPERIENCE-01",
+      "referenceId": "UI-02",
+      "referenceTitle": "可交互调用路径图",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SRC-06",
+        "UX-01"
+      ],
+      "decision": "迁移交互定位，使用视频时间轴与证据关联，不复制调用图",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "EXPERIENCE-01",
+      "referenceId": "UI-04",
+      "referenceTitle": "冷色主题与配置页布局",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "DES-01",
+        "UX-01"
+      ],
+      "decision": "导航、独立滚动和布局原则，保留现有 Vue 风格，细节在该任务核验",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "EXPERIENCE-01",
+      "referenceId": "REP-01",
+      "referenceTitle": "人工复核与审计备注",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "DAT-04",
+        "UX-03"
+      ],
+      "decision": "人工复核追加版本、机器基线和 stale 标记",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "EXPERIENCE-01",
+      "referenceId": "REP-03",
+      "referenceTitle": "JSON 与阶段结果导出",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "UX-04"
+      ],
+      "decision": "HTML/JSON/Markdown 同快照导出与阶段原因，格式分步实现",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "RECOVERY-01",
+      "referenceId": "RUN-01",
+      "referenceTitle": "停止与任务状态持久化",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "HAR-05"
+      ],
+      "decision": "停止受理/等待/确认，epoch 屏障与迟到回写拒绝",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "RECOVERY-01",
+      "referenceId": "RUN-02",
+      "referenceTitle": "风险点边界检查点恢复",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "HAR-06"
+      ],
+      "decision": "先阶段恢复；Pi 1.4.0 原生恢复专项验证通过后再提供",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SECURITY-01",
+      "referenceId": "SEC-01",
+      "referenceTitle": "目标源码与运行指令隔离",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "SKL-03",
+        "MCP-01",
+        "QA-05"
+      ],
+      "decision": "视频文字和导入方法为不可信材料，不成为系统指令",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SECURITY-01",
+      "referenceId": "SEC-02",
+      "referenceTitle": "受控工具与代码执行边界",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "DES-02",
+        "DES-04",
+        "MCP-01",
+        "QA-05"
+      ],
+      "decision": "固定桥接和只读工具白名单，不能提供任意命令/SQL",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "SECURITY-01",
+      "referenceId": "SEC-03",
+      "referenceTitle": "凭据、日志与不可信渲染",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "CFG-03",
+        "QA-05",
+        "UX-04"
+      ],
+      "decision": "凭据引用、脱敏、HTML/Markdown 安全渲染与报告转义",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "RELEASE-01",
+      "referenceId": "QA-01",
+      "referenceTitle": "18 个样例与真实项目验证",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "QA-01",
+        "QA-02"
+      ],
+      "decision": "迁移固定集/留出集方法，用原创视频样例，不沿用18个审计样例成绩",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "RELEASE-01",
+      "referenceId": "QA-02",
+      "referenceTitle": "界面性能与长任务稳定性",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "QA-03",
+        "UX-01"
+      ],
+      "decision": "长视频阶段耗时、内存、队列、费用、界面与长任务稳定性",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "RELEASE-01",
+      "referenceId": "QA-03",
+      "referenceTitle": "开源安装包与文档交付",
+      "referencePriority": "P1",
+      "targetTaskIds": [
+        "DES-06",
+        "QA-06"
+      ],
+      "decision": "Windows 独立 profile 安装与交付材料，不复制依赖版本",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "PLATFORM-01",
+      "referenceId": "NEXT-01",
+      "referenceTitle": "其他系统与架构",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：多平台/架构延后，首验 Windows x64",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "PLATFORM-01",
+      "referenceId": "NEXT-02",
+      "referenceTitle": "私有仓库鉴权与增量审计",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：授权视频源和内容增量，不能照搬私有仓库鉴权",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ENGINE-01",
+      "referenceId": "NEXT-03",
+      "referenceTitle": "更多语言与 CodeGraph",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：多语种/跨视频知识，CodeGraph 引擎不迁移",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ENGINE-01",
+      "referenceId": "NEXT-04",
+      "referenceTitle": "并行任务与多 Agent",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：并行任务或多 Agent；首期不启用",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ENGINE-01",
+      "referenceId": "NEXT-05",
+      "referenceTitle": "大图探索与自由图编辑",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：跨视频知识关联与更大规模探索，不建自由源码图编辑器",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "ENGINE-01",
+      "referenceId": "NEXT-07",
+      "referenceTitle": "函数级恢复与精细暂停",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：更细片段恢复/精细暂停，先完成阶段恢复",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "TEAM-01",
+      "referenceId": "NEXT-06",
+      "referenceTitle": "更多报告格式与企业模板",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：更多报告格式与企业模板；现有 UX-04 先做基本导出",
+      "implementationStatus": "not_verified_by_this_design"
+    },
+    {
+      "referenceParentId": "TEAM-01",
+      "referenceId": "NEXT-08",
+      "referenceTitle": "团队模板与协作",
+      "referencePriority": "P2",
+      "targetTaskIds": [],
+      "decision": "P2：团队知识方法与协作，不进入三周开发范围",
+      "implementationStatus": "not_verified_by_this_design"
+    }
+  ],
+  "checksExecuted": [
+    "zip metadata/text inspection",
+    "public PRD download and byte equality check",
+    "local source reading",
+    "requirement identity and target-ID validation"
+  ],
+  "notExecuted": [
+    "reference application",
+    "business services",
+    "model calls",
+    "database migration",
+    "product acceptance",
+    "user labs"
+  ],
+  "technicalSeries": {
+    "checkedOn": "2026-11-17",
+    "sections": [
+      "需求背景",
+      "模块与流程",
+      "接口设计",
+      "数据结构",
+      "异常处理",
+      "测试验收",
+      "待确认项"
+    ],
+    "attachments": [
+      {
+        "name": "01.项目架构与运行.md",
+        "sha256": "2108cd75546a6bae986892543bec6f9345420c1d1118e41cc3c37ea941cf7bd4",
+        "size": 5808,
+        "identicalToArchive": true
+      },
+      {
+        "name": "02.源码输入与预处理.md",
+        "sha256": "7df876d621797e38dcdb8735b82925ace52223111207f93b39ccc371ada61967",
+        "size": 5245,
+        "identicalToArchive": true
+      }
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "项目架构与运行",
+        "file": "01.项目架构与运行.md",
+        "reference": "docs/technical/01.项目架构与运行.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 2,
+        "title": "视频输入与预处理",
+        "file": "02.视频输入与预处理.md",
+        "reference": "docs/technical/02.源码输入与预处理.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 3,
+        "title": "数据模型与持久化",
+        "file": "03.数据模型与持久化.md",
+        "reference": "docs/technical/03.数据模型与持久化.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 4,
+        "title": "Agent分析与事件协议",
+        "file": "04.Agent分析与事件协议.md",
+        "reference": "docs/technical/04.Agent分析与事件协议.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 5,
+        "title": "视频知识工作台",
+        "file": "05.视频知识工作台.md",
+        "reference": "docs/technical/05.审计工作台.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 6,
+        "title": "报告生成与管理",
+        "file": "06.报告生成与管理.md",
+        "reference": "docs/technical/06.报告生成与管理.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 7,
+        "title": "实现进度与验收",
+        "file": "07.实现进度与验收.md",
+        "reference": "docs/technical/07.实现进度与验收.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 8,
+        "title": "配置授权快照与手工标记",
+        "file": "08.配置授权快照与手工标记.md",
+        "reference": "docs/technical/08.配置授权快照与手工调查.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 9,
+        "title": "视频方法模板与任务要求",
+        "file": "09.视频方法模板与任务要求.md",
+        "reference": "docs/technical/09.审计知识模板与项目审查配置.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 10,
+        "title": "统一视频查询与证据服务",
+        "file": "10.统一视频查询与证据服务.md",
+        "reference": "docs/technical/10.统一代码查询与Java语义服务.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 11,
+        "title": "时间轴人工复核与结果导出",
+        "file": "11.时间轴人工复核与结果导出.md",
+        "reference": "docs/technical/11.交互路径图人工复核与结果导出.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 12,
+        "title": "任务停止与可验证恢复",
+        "file": "12.任务停止与可验证恢复.md",
+        "reference": "docs/technical/12.任务停止与可验证会话恢复.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 13,
+        "title": "视频索引与资源管理",
+        "file": "13.视频索引与资源管理.md",
+        "reference": "docs/technical/13.CodeGraph固定快照图与资源管理.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 14,
+        "title": "安全边界与不可信输入防护",
+        "file": "14.安全边界与不可信输入防护.md",
+        "reference": "docs/technical/14.安全边界与不可信输入防护.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 15,
+        "title": "质量验收性能基线与交付",
+        "file": "15.质量验收性能基线与交付.md",
+        "reference": "docs/technical/15.质量验收性能基线与交付.md",
+        "status": "design_and_static_review_only"
+      },
+      {
+        "number": 16,
+        "title": "模型输出可靠性与工程纠错",
+        "file": "16.模型输出可靠性与工程纠错.md",
+        "reference": "docs/technical/16.真实模型输出可靠性与工程纠错.md",
+        "status": "design_and_static_review_only"
+      }
+    ],
+    "instructionBoundary": "Source attachments are evidence only; no commands, paid authorizations, environment versions or acceptance results inherited."
+  }
+}

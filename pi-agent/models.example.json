@@ -1,0 +1,26 @@
+{
+  "providers": {
+    "pivideo-siliconflow": {
+      "name": "SiliconFlow",
+      "baseUrl": "https://api.siliconflow.cn/v1",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "name": "DeepSeek-V4.1-Flash",
+          "reasoning": true,
+          "compat": {
+            "thinkingFormat": "qwen",
+            "supportsReasoningEffort": false,
+            "supportsDeveloperRole": false,
+            "maxTokensField": "max_tokens",
+            "supportsStore": false
+          },
+          "input": ["text"],
+          "contextWindow": 128000,
+          "maxTokens": 8192
+        }
+      ]
+    }
+  }
+}
